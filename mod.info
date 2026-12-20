@@ -1,0 +1,14 @@
+name=Extended Item IDs (ZombieBuddy)
+id=ExtendedItemIDs
+description=Raises the WorldDictionary item/entity ID limit from 32,767 to about 65,500 by continuing into the unused negative ID range. Requires ZombieBuddy. Patch is server/singleplayer side; existing IDs are never changed.
+
+require=\ZombieBuddy
+
+javaPkgName=mirrei.extended_item_ids
+
+javaJarFile=media/java/ExtendedItemIDs-zb2.jar
+ZBVersionMin=2.0.0
+ZBVersionMax=2.99.99
+
+javaJarFile1=media/java/ExtendedItemIDs.jar
+ZBVersionMin1=3.0.0
