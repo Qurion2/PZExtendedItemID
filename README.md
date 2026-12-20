@@ -20,10 +20,12 @@ to about 65,500.
 - Existing IDs are never changed.
 
 ## Install
-Copy the `ExtendedItemIDs` folder to `%USERPROFILE%\Zomboid\mods\`.
+Copy a built version of the `ExtendedItemIDs` folder to `%USERPROFILE%\Zomboid\mods\`.
 Works with ZombieBuddy 2.x (current Steam release) and 3.x (beta); `mod.info` picks the right jar.
 The jar is unsigned, so ZombieBuddy will ask once whether to load it.
 In multiplayer, the server needs the mod (IDs are assigned on the server).
+
+On workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3836013737
 
 ## Changes
 - 1.1: a batch that doesn't fit the vanilla range is now split instead of moved whole into the
